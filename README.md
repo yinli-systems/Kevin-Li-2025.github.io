@@ -1,33 +1,71 @@
-# Yin Li Personal Site
+# Yin Li — research engineering portfolio
 
-Source for [kevin-li-2025.github.io](https://kevin-li-2025.github.io/).
+[![Site checks](https://github.com/yinli-systems/Kevin-Li-2025.github.io/actions/workflows/site.yml/badge.svg)](https://github.com/yinli-systems/Kevin-Li-2025.github.io/actions/workflows/site.yml)
 
-This is a static research engineering portfolio for LLM systems, reproducible evaluation, post-training, retrieval infrastructure, and traceable agent workflows. It intentionally stays dependency-free: one HTML file, one CSS file, and no build step.
+Source for Yin Li's static research-engineering portfolio, published at
+[yinli-systems.github.io/Kevin-Li-2025.github.io](https://yinli-systems.github.io/Kevin-Li-2025.github.io/).
+The site connects LLM systems, executable evaluation, post-training, retrieval,
+and upstream open-source work to concrete repositories and evidence.
 
-## Featured Work
+## What is here
 
-- [Triton PR #10411](https://github.com/triton-lang/triton/pull/10411): merged upstream runtime cache-group integrity fix with full integration CI across NVIDIA, AMD, and macOS runners
-- [l20-edu-135m-pretrain](https://github.com/Kevin-Li-2025/l20-edu-135m-pretrain): from-scratch 135M Transformer pretraining on 10B FineWeb-Edu tokens using one NVIDIA L20
-- [L20-CodeForge](https://github.com/Kevin-Li-2025/L20-CodeForge): single-L20 post-training and verifier-guided inference stack for executable code benchmarks
-- [nl2sql-benchmark](https://github.com/Kevin-Li-2025/nl2sql-benchmark): reproducible text-to-SQL fine-tuning and multi-path inference benchmark
-- [goemotions-roberta-large-focal](https://github.com/Kevin-Li-2025/goemotions-roberta-large-focal): RoBERTa-large emotion classifier with focal loss and reported test macro-F1 0.5330
-- [finmteb-zh-reranker-sota](https://github.com/Kevin-Li-2025/finmteb-zh-reranker-sota): FinanceMTEB Chinese reranking snapshot with Qwen3-Reranker-8B
-- [llm-quant-bench](https://github.com/Kevin-Li-2025/llm-quant-bench): quantized LLM quality-retention, throughput, latency, and availability benchmark toolkit
-- [signal-rag](https://github.com/Kevin-Li-2025/signal-rag): retrieval workbench with citation checks and source-trust tiers
-- [scitrace-rl](https://github.com/Kevin-Li-2025/scitrace-rl): trace, validation, and reward infrastructure for scientific agents
-- [coreb-retrieval-sota](https://github.com/Kevin-Li-2025/coreb-retrieval-sota): reproducible retrieval benchmark snapshot with CI-backed artifacts
+The portfolio is deliberately dependency-free and has no generated output:
 
-## Local Preview
+| Path | Role |
+| --- | --- |
+| `index.html` | Semantic page structure, project summaries, evidence links, and metadata. |
+| `styles.css` | Responsive layout and visual system. |
+| `scripts/check_site.py` | Deterministic structural, accessibility, JSON-LD, and local-link checks. |
+| `.github/workflows/site.yml` | Runs the same site check for every push and pull request. |
 
-Open `index.html` directly in a browser, or serve the directory with any static file server:
+## Local preview
 
 ```bash
 python3 -m http.server 8080
 ```
 
-## Update Checklist
+Then open <http://localhost:8080>. Because the site uses only relative static
+assets, opening `index.html` directly also works.
 
-- Keep project links aligned with renamed GitHub repositories.
-- Prefer concrete evidence: benchmark names, hardware, reproducibility notes, artifacts, and explicit claim boundaries.
-- Keep the positioning centered on research engineering and systems work.
-- Avoid adding a build system unless generated pages or shared components become necessary.
+## Verification
+
+Run the repository's dependency-free check before publishing:
+
+```bash
+python3 scripts/check_site.py
+git diff --check
+```
+
+The checker verifies that local assets exist, fragment links resolve to unique
+IDs, images have alternative text, the document has one `<h1>`, core metadata
+is present, and embedded JSON-LD parses. External URLs are intentionally not
+fetched, so CI stays deterministic; their destinations still need manual review
+when portfolio evidence changes.
+
+## Publishing workflow
+
+GitHub Pages serves the `main` branch. A content update should:
+
+1. link each claim to a repository, pull request, issue, or committed artifact;
+2. keep project names and the `yinli-systems` account URL current;
+3. run `python3 scripts/check_site.py` and preview desktop/mobile layouts;
+4. merge only after the site check passes.
+
+## Evidence boundary
+
+This repository is a navigation and presentation layer, not the source of the
+benchmark results it describes. A linked project's own artifacts and protocol
+define what a result supports. Wording should distinguish model results from
+system-level gains, local reproductions from official leaderboards, and merged
+upstream work from open reports.
+
+## Roadmap
+
+- Add a scheduled external-link audit with rate limiting and redirect reporting.
+- Add a lightweight browser accessibility pass without introducing a build step.
+- Keep the project matrix generated only if a checked, human-readable source of
+  truth is introduced; until then, explicit HTML makes review straightforward.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
