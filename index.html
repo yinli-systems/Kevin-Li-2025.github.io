@@ -10,6 +10,11 @@
   <meta property="og:url" content="https://yinli-systems.github.io/Kevin-Li-2025.github.io/">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/215896158?v=4">
   <link rel="canonical" href="https://yinli-systems.github.io/Kevin-Li-2025.github.io/">
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
   <title>Yin Li | Foundation Models &amp; ML Systems</title>
 </head>
@@ -39,7 +44,7 @@
         </div>
       </div>
       <aside class="profile-photo">
-        <img src="https://avatars.githubusercontent.com/u/215896158?v=4" alt="Yin Li's GitHub profile image" width="160" height="160">
+        <img src="https://avatars.githubusercontent.com/u/215896158?v=4&amp;s=320" alt="Yin Li's GitHub profile image" width="156" height="156">
         <p>University of Birmingham<br>AI &amp; Computer Science</p>
       </aside>
     </section>
@@ -54,6 +59,12 @@
           <div class="project-label">Foundation model family <span>Ongoing research</span></div>
           <h3>Epode</h3>
           <p class="project-lead">Sparse mixture-of-experts language models, designed and pretrained from scratch.</p>
+          <ul class="family-chips" aria-label="Model sizes">
+            <li style="--c: var(--note)">Note <small>0.5B</small></li>
+            <li style="--c: var(--verse)">Verse <small>1B</small></li>
+            <li style="--c: var(--canto)">Canto <small>3.3B</small></li>
+            <li style="--c: var(--saga)">Saga <small>7B</small></li>
+          </ul>
           <p>Four sizes, each with a chat version: Note 0.5B, Verse 1B, Canto 3.3B and Saga 7B, in English and Chinese. I designed the architecture and ran the whole pipeline on a small GPU budget: data curation, pretraining, post-training, evaluation and serving.</p>
           <div class="metric-grid">
             <div><strong>6.93B / 1.39B</strong><small>Saga 7B total / active parameters</small></div>
