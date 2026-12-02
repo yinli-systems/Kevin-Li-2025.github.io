@@ -56,6 +56,9 @@ h3 { font-size: 1.18rem; line-height: 1.35; letter-spacing: -.016em; margin-bott
 .scope { font-size: .82rem; line-height: 1.55; }
 .research-card .link-row { margin-top: auto; }
 .flagship .scope { margin: 12px 0 0; }
+.arch-figure { margin: 4px 0 18px; padding: 10px; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow-x: auto; }
+.arch-figure img { display: block; width: 100%; min-width: 620px; height: auto; }
+.arch-figure figcaption { margin-top: 8px; font-size: .82rem; line-height: 1.5; color: var(--muted); }
 .papers, .oss-list { border-top: 1px solid var(--line); }
 .paper-row, .oss-row { display: grid; grid-template-columns: 72px minmax(0,1fr); gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .paper-year { color: var(--muted); font-weight: 650; font-size: .9rem; padding-top: 4px; }

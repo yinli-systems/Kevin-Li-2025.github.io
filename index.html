@@ -53,15 +53,28 @@
         <article class="research-card flagship">
           <div class="project-label">Foundation model family <span>Ongoing research</span></div>
           <h3>Epode</h3>
-          <p class="project-lead">Building compact foundation models from scratch.</p>
-          <p>Research across model architecture, data curation, pretraining, post-training and inference. The family includes Note, Verse, Canto and Saga, with models ranging from approximately 0.5B to 7B parameters.</p>
+          <p class="project-lead">Sparse mixture-of-experts language models, designed and pretrained from scratch.</p>
+          <p>Four sizes, each with a chat version: Note 0.5B, Verse 1B, Canto 3.3B and Saga 7B, in English and Chinese. I designed the architecture and ran the whole pipeline on a small GPU budget: data curation, pretraining, post-training, evaluation and serving.</p>
           <div class="metric-grid">
-            <div><strong>0.5–7B</strong><small>Model family scale</small></div>
-            <div><strong>4</strong><small>Named model sizes</small></div>
-            <div><strong>Dense / MoE</strong><small>Architecture research</small></div>
+            <div><strong>6.93B / 1.39B</strong><small>Saga 7B total / active parameters</small></div>
+            <div><strong>106B</strong><small>Saga pretraining tokens</small></div>
+            <div><strong>~301</strong><small>B300 GPU-hours for Saga v2</small></div>
           </div>
-          <div class="link-row"><a class="solid-link" href="https://huggingface.co/Epode">Model collection</a></div>
-          <p class="scope">Research family; individual checkpoint availability and evaluation scope vary by model.</p>
+          <figure class="arch-figure">
+            <img src="assets/saga7b_architecture.svg" width="1240" height="950" loading="lazy" alt="Saga 7B architecture: decoder-only sparse mixture-of-experts Transformer with gated GQA attention, 44 routed experts (top-4) plus a shared expert, and interleaved sliding-window and global attention layers">
+            <figcaption>Saga 7B architecture: 24 pre-norm blocks, a dense SwiGLU feed-forward in layers 1–2 and a 44-expert top-4 mixture of experts with a shared expert in layers 3–24; gated GQA attention, with global attention every fourth layer and a 1,024-token window elsewhere.</figcaption>
+          </figure>
+          <div class="metric-grid">
+            <div><strong>70.9</strong><small>avg8, eight 0-shot tasks (base)</small></div>
+            <div><strong>65.4</strong><small>GSM8K, 8-shot CoT (base)</small></div>
+            <div><strong>69.1</strong><small>IFEval, prompt-level strict (chat)</small></div>
+          </div>
+          <figure class="arch-figure">
+            <img src="assets/epode_base_benchmarks.svg" width="1600" height="740" loading="lazy" alt="Grouped bar chart of the four Epode base models, Note 0.5B, Verse 1B, Canto 3.3B and Saga 7B, on avg8, HellaSwag, PIQA, WinoGrande, BoolQ, ARC-Challenge, MMLU, MMLU-Pro, GSM8K, HumanEval and MBPP; scores rise with model size on every task, with Saga 7B highest throughout">
+            <figcaption>The four base models on the same evaluation protocol (lm-eval 0.4.13, full test sets, greedy decoding).</figcaption>
+          </figure>
+          <div class="link-row"><a class="solid-link" href="https://huggingface.co/epode-ai">Hugging Face organization</a></div>
+          <p class="scope">Scores from my own harness (lm-eval 0.4.13 settings, greedy decoding, full test sets), not official leaderboard numbers. Training data was checked against a 13-gram index of every evaluation set. Checkpoint availability varies by model.</p>
         </article>
 
         <article class="research-card">
