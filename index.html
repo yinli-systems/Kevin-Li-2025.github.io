@@ -1,564 +1,184 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Yin Li researches foundation-model pretraining, efficient inference, reproducible evaluation, and upstream ML systems."
-    />
-    <meta property="og:title" content="Yin Li | LLM Systems Engineering" />
-    <meta
-      property="og:description"
-      content="Foundation-model research and ML systems engineering: from-scratch pretraining, efficient inference, evaluation, and upstream contributions."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://yinli-systems.github.io/Kevin-Li-2025.github.io/" />
-    <meta property="og:image" content="https://avatars.githubusercontent.com/u/215896158?v=4" />
-    <title>Yin Li | LLM Systems Engineering</title>
-    <link rel="canonical" href="https://yinli-systems.github.io/Kevin-Li-2025.github.io/" />
-    <link rel="stylesheet" href="styles.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Yin Li",
-        "url": "https://yinli-systems.github.io/Kevin-Li-2025.github.io/",
-        "sameAs": ["https://github.com/yinli-systems"],
-        "knowsAbout": [
-          "Large language models",
-          "Post-training",
-          "Verifier-guided inference",
-          "Retrieval evaluation",
-          "Agent traces",
-          "Benchmark infrastructure",
-          "AI for Science infrastructure"
-        ]
-      }
-    </script>
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Yin Li home">
-        <span class="brand-mark">YL</span>
-        <span>Yin Li</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#systems">Systems</a>
-        <a href="#publications">Papers</a>
-        <a href="#evidence">Evidence</a>
-        <a href="#stack">Stack</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yin Li — foundation model research, efficient training and inference, and upstream machine learning systems.">
+  <meta property="og:title" content="Yin Li | Foundation Models &amp; ML Systems">
+  <meta property="og:description" content="Selected research, publications, and open-source contributions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yinli-systems.github.io/Kevin-Li-2025.github.io/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/215896158?v=4">
+  <link rel="canonical" href="https://yinli-systems.github.io/Kevin-Li-2025.github.io/">
+  <link rel="stylesheet" href="styles.css">
+  <title>Yin Li | Foundation Models &amp; ML Systems</title>
+</head>
+<body class="portfolio">
+  <header class="topbar">
+    <a class="wordmark" href="#top">Yin Li</a>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#opensource">Open source</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="top" class="page">
+    <section class="intro" aria-labelledby="intro-title">
+      <div>
+        <p class="kicker">Foundation models / ML systems</p>
+        <h1 id="intro-title">Yin Li</h1>
+        <p class="lead">I study how to build more compute-efficient foundation models and make their training and inference systems more reliable.</p>
+        <p class="intro-detail">My research spans model architecture, data-efficient pretraining, inference cost modelling, and empirical evaluation. I also contribute to the open-source infrastructure that supports modern ML systems.</p>
+        <div class="link-row">
+          <a class="solid-link" href="https://github.com/yinli-systems">GitHub</a>
+          <a class="plain-link" href="https://huggingface.co/Epode">Hugging Face</a>
+          <a class="plain-link" href="#publications">Publications</a>
+        </div>
+      </div>
+      <aside class="profile-photo">
+        <img src="https://avatars.githubusercontent.com/u/215896158?v=4" alt="Yin Li's GitHub profile image" width="160" height="160">
+        <p>Independent research<br>and open-source ML systems</p>
+      </aside>
+    </section>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Foundation models | ML systems | efficient training</p>
-          <h1>Yin Li</h1>
-          <p class="headline">
-            I study and build foundation models, efficient training and inference systems, and reproducible
-            evaluation infrastructure, connecting research questions to measured evidence and upstream contributions.
-          </p>
-          <div class="hero-actions" aria-label="Primary links">
-            <a class="button primary" href="https://github.com/yinli-systems">GitHub</a>
-            <a class="button secondary" href="#systems">Selected systems</a>
-            <a class="button secondary" href="#publications">Research papers</a>
+    <section class="portfolio-section" id="research" aria-labelledby="research-title">
+      <header class="section-label">
+        <p class="kicker">01 / Selected research</p>
+        <h2 id="research-title">Foundation models &amp; efficient systems</h2>
+      </header>
+      <div class="research-grid">
+        <article class="research-card flagship">
+          <div class="project-label">Foundation model family <span>Ongoing research</span></div>
+          <h3>Epode</h3>
+          <p class="project-lead">Building compact foundation models from scratch.</p>
+          <p>Research across model architecture, data curation, pretraining, post-training and inference. The family includes Note, Verse, Canto and Saga, with models ranging from approximately 0.5B to 7B parameters.</p>
+          <div class="metric-grid">
+            <div><strong>0.5–7B</strong><small>Model family scale</small></div>
+            <div><strong>4</strong><small>Named model sizes</small></div>
+            <div><strong>Dense / MoE</strong><small>Architecture research</small></div>
           </div>
-        </div>
+          <div class="link-row"><a class="solid-link" href="https://huggingface.co/Epode">Model collection</a></div>
+          <p class="scope">Research family; individual checkpoint availability and evaluation scope vary by model.</p>
+        </article>
 
-        <aside class="signal-panel" aria-label="Profile signal summary">
-          <div class="profile-snapshot">
-            <img
-              class="avatar"
-              src="https://avatars.githubusercontent.com/u/215896158?v=4"
-              alt="Yin Li GitHub avatar"
-            />
-            <div>
-              <p class="panel-label">Current surface</p>
-              <strong>Research engineering for LLM systems</strong>
-            </div>
+        <article class="research-card">
+          <div class="project-label">From-scratch pretraining <span>Released</span></div>
+          <h3>L20-1B-20B-Base</h3>
+          <p>A 1.100B-parameter dense language model and tokenizer trained from random initialization on one NVIDIA L20. The evaluation includes a frozen comparison against 36 checkpoints.</p>
+          <div class="metric-grid">
+            <div><strong>20B</strong><small>Prediction tokens</small></div>
+            <div><strong>71.06%</strong><small>Estimated MFU</small></div>
+            <div><strong>1 GPU</strong><small>NVIDIA L20</small></div>
           </div>
-          <div class="signal-grid">
-            <div>
-              <span>Primary loop</span>
-              <strong>Measure -> trace -> improve</strong>
-            </div>
-            <div>
-              <span>Artifact style</span>
-              <strong>Commands, reports, hashes</strong>
-            </div>
-            <div>
-              <span>Focus</span>
-              <strong>Evaluation under distribution shift</strong>
-            </div>
-            <div>
-              <span>Upstream OSS</span>
-              <strong>vLLM, TorchTitan, Triton, FlashAttention, DataFusion</strong>
-            </div>
+          <p class="scope">Time-weighted MFU reconstructed from logged intervals; seven-task zero-shot macro 51.26%, or 49.94% without BoolQ. Comparisons include both wins and losses.</p>
+          <div class="link-row">
+            <a class="plain-link" href="https://github.com/yinli-systems/l20-pretraining-lab/blob/main/pretraining/MODEL_CARD.md">Model card</a>
+            <a class="plain-link" href="https://github.com/yinli-systems/l20-pretraining-lab">Code &amp; evidence</a>
           </div>
-        </aside>
-      </section>
+        </article>
 
-      <section class="signal-strip" aria-label="Engineering signals">
-        <div>
-          <span>01</span>
-          <strong>Post-training pipelines</strong>
-          <p>SFT/DPO-style flows, verifier checks, and executable benchmark exports.</p>
-        </div>
-        <div>
-          <span>02</span>
-          <strong>Retrieval evaluation</strong>
-          <p>Query planning, source trust, citation grounding, and regression tests.</p>
-        </div>
-        <div>
-          <span>03</span>
-          <strong>Agent observability</strong>
-          <p>Tool traces, validators, retry paths, reward labels, and escalation boundaries.</p>
-        </div>
-        <div>
-          <span>04</span>
-          <strong>Efficient model systems</strong>
-          <p>Single-GPU training, quantization, runtime/cache correctness, and reproducible runs.</p>
-        </div>
-      </section>
+        <article class="research-card">
+          <div class="project-label">LLM inference research <span>Technical report</span></div>
+          <h3>When Token Budgets Lie</h3>
+          <p>Identifies the missing request-pairing information in aggregate chunked-prefill cost models, using controlled pairing swaps and replication on L20 and A100 GPUs.</p>
+          <div class="metric-grid two">
+            <div><strong>56–340 ms</strong><small>Aggregate-model MAE</small></div>
+            <div><strong>1.2–3.1 ms</strong><small>Pairing-aware MAE</small></div>
+          </div>
+          <p class="scope">Geometry-out-of-distribution prediction error across seven model/GPU datasets. Improved prediction did not establish improved scheduler goodput.</p>
+          <div class="link-row">
+            <a class="plain-link" href="https://github.com/yinli-systems/single-gpu-inference-lab/blob/main/docs/when-token-budgets-lie.md">Read technical report</a>
+            <a class="plain-link" href="https://github.com/yinli-systems/single-gpu-inference-lab">Code &amp; evidence</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-      <section class="section" id="systems">
-        <div class="section-heading">
-          <p class="eyebrow">Selected systems</p>
-          <h2>Repositories organized around evidence, not screenshots.</h2>
-          <p>
-            The strongest projects expose the full path from setup to artifact: commands, benchmark inputs,
-            result files, known boundaries, and the exact claim each run supports.
-          </p>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card feature">
-            <div class="project-topline">
-              <p class="project-type">Foundation models | pretraining and post-training</p>
-              <a href="https://huggingface.co/epode-ai">Hugging Face</a>
-            </div>
-            <h3>Epode — Foundation Model Research</h3>
-            <p>
-              Independent research on compact language models, spanning architecture design,
-              data curation, from-scratch pretraining, post-training, evaluation and inference.
-              The main family includes Note, Verse, Canto and Saga; public model cards document
-              released artifacts separately from ongoing experiments.
-            </p>
-            <dl class="proof-list">
-              <div><dt>Research</dt><dd>Dense and sparse model architectures, compute efficiency, model quality</dd></div>
-              <div><dt>Artifacts</dt><dd><a href="https://huggingface.co/epode-ai">Epode model collection</a></dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Released model | single-GPU pretraining</p>
-              <a href="https://github.com/yinli-systems/l20-pretraining-lab">Repository</a>
-            </div>
-            <h3>Prelude-1B-Base (L20-1B-20B-Base)</h3>
-            <p>
-              A 1.100B-parameter dense language model and tokenizer trained from scratch
-              on 20B prediction tokens with one NVIDIA L20. A frozen 36-checkpoint comparison
-              records both wins and losses against public baselines.
-            </p>
-            <dl class="proof-list">
-              <div><dt>Training</dt><dd>12,824 tokens/s and 71.06% time-weighted estimated MFU over the reconstructed logger intervals</dd></div>
-              <div><dt>Evaluation</dt><dd>51.26% seven-task zero-shot macro; 49.94% excluding BoolQ</dd></div>
-              <div><dt>Evidence</dt><dd><a href="https://github.com/yinli-systems/l20-pretraining-lab/blob/main/pretraining/MODEL_CARD.md">Model card</a> · <a href="https://huggingface.co/epode-ai/Prelude-1B-Base">Weights</a></dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card feature">
-            <div class="project-topline">
-              <p class="project-type">Upstream OSS | compiler/runtime</p>
-              <a href="https://github.com/search?q=author%3Ayinli-systems+is%3Apr+is%3Amerged&amp;type=pullrequests">Merged PRs</a>
-            </div>
-            <h3>Upstream model-system fixes</h3>
-            <p>
-              Merged contributions across vLLM, PyTorch TorchTitan, Triton, FlashAttention, Apache DataFusion, Apache Arrow, Apache TVM, Microsoft ONNX Runtime, Inspect AI, scikit-learn, Ray, CARLA, and xgrammar,
-              focused on runtime correctness, distributed autoscaling metrics, LoRA fine-tuning behavior,
-              spill execution configuration, CuTe/SM120 compile handling, benchmarking reliability, Array API/DLPack interop safety, ONNX frontend behavior, CUDA/FMHA initialization, structured-generation parser edge cases, and high-signal
-              upstream bug reports including AI tooling security/correctness boundaries.
-            </p>
-            <dl class="proof-list">
-              <div>
-                <dt>vLLM</dt>
-                <dd><a href="https://github.com/vllm-project/vllm/pull/59518">PR #59518</a> and <a href="https://github.com/vllm-project/vllm/pull/58181">PR #58181</a> merged; live-server logprob parity mismatches fell from 215 to 0 across 1,632 comparable positions.</dd>
-              </div>
-              <div>
-                <dt>Distributed RL</dt>
-                <dd><a href="https://github.com/pytorch/torchtitan/pull/4685">TorchTitan PR #4685</a> merged; vocabulary-sharded logprobs and entropy avoid full-vocabulary gathers, preserving the reference gradient semantics.</dd>
-              </div>
-              <div>
-                <dt>DataFusion</dt>
-                <dd><a href="https://github.com/apache/datafusion/pull/25300">PR #25300</a> merged; one sliced-list component benchmark improved from 184.46 µs to 0.823 µs, not an end-to-end query speedup. <a href="https://github.com/apache/datafusion/pull/25303">PR #25303</a> extends dictionary grouping benchmark coverage.</dd>
-              </div>
-              <div>
-                <dt>Arrow / Inspect AI</dt>
-                <dd><a href="https://github.com/apache/arrow-rs/pull/10907">Arrow PR #10907</a>, <a href="https://github.com/apache/arrow-rs/pull/10298">#10298</a>, and <a href="https://github.com/UKGovernmentBEIS/inspect_ai/pull/4371">Inspect AI PR #4371</a> merged; correctness and bounded transport.</dd>
-              </div>
-              <div>
-                <dt>Full record</dt>
-                <dd><a href="https://github.com/yinli-systems/yinli-systems/blob/main/UPSTREAM.md">Upstream contribution index</a> distinguishes merged changes, adopted fixes, reviews, reports and open proposals.</dd>
-              </div>
-              <div>
-                <dt>scikit-learn</dt>
-                <dd>
-                  <a href="https://github.com/scikit-learn/scikit-learn/pull/34380">PR #34380</a> merged
-                </dd>
-              </div>
-              <div>
-                <dt>Triton</dt>
-                <dd>
-                  <a href="https://github.com/triton-lang/triton/pull/10411">PR #10411</a> and
-                  <a href="https://github.com/triton-lang/triton/pull/10413">PR #10413</a> merged
-                </dd>
-              </div>
-              <div>
-                <dt>TVM</dt>
-                <dd><a href="https://github.com/apache/tvm/pull/19818">PR #19818</a> merged</dd>
-              </div>
-              <div>
-                <dt>TorchTitan</dt>
-                <dd><a href="https://github.com/pytorch/torchtitan/pull/3456">PR #3456</a> merged</dd>
-              </div>
-              <div>
-                <dt>DataFusion</dt>
-                <dd><a href="https://github.com/apache/datafusion/pull/23066">PR #23066</a> and <a href="https://github.com/apache/datafusion/pull/23226">PR #23226</a> merged</dd>
-              </div>
-              <div>
-                <dt>CARLA</dt>
-                <dd><a href="https://github.com/carla-simulator/carla/pull/9791">PR #9791</a> merged into <code>ue5-dev</code></dd>
-              </div>
-              <div>
-                <dt>FlashAttention</dt>
-                <dd><a href="https://github.com/Dao-AILab/flash-attention/pull/2671">PR #2671</a> merged</dd>
-              </div>
-              <div>
-                <dt>Ray</dt>
-                <dd><a href="https://github.com/ray-project/ray/pull/64184">PR #64184</a> merged</dd>
-              </div>
-              <div>
-                <dt>ONNX Runtime</dt>
-                <dd><a href="https://github.com/microsoft/onnxruntime/pull/29140">PR #29140</a> merged</dd>
-              </div>
-              <div>
-                <dt>xgrammar</dt>
-                <dd><a href="https://github.com/mlc-ai/xgrammar/pull/667">PR #667</a> merged</dd>
-              </div>
-              <div>
-                <dt>Gradio</dt>
-                <dd>
-                  <a href="https://github.com/gradio-app/gradio/issues/13556">Issue #13556</a> confirmed and fixed upstream via
-                  <a href="https://github.com/gradio-app/gradio/pull/13580">PR #13580</a>
-                </dd>
-              </div>
-              <div>
-                <dt>PyTorch</dt>
-                <dd><a href="https://github.com/pytorch/pytorch/issues/188023">Issue #188023</a> triaged as a DLPack crash bug</dd>
-              </div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Pretraining | single-GPU scaling</p>
-              <a href="https://github.com/yinli-systems/l20-edu-135m-pretrain">Repository</a>
-            </div>
-            <h3>l20-edu-135m-pretrain</h3>
-            <p>
-              From-scratch 135M Transformer pretraining on one NVIDIA L20: 10B FineWeb-Edu tokens
-              followed by approximately 3B curated continuation tokens, with a public checkpoint and matched evaluation.
-            </p>
-            <dl class="proof-list">
-              <div><dt>Proof</dt><dd>Public checkpoint, lm-eval runs, single-GPU training recipe</dd></div>
-              <div><dt>Axis</dt><dd>Pretraining, scaling discipline, reproducibility</dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Single-GPU LLM systems | kernels and serving</p>
-              <a href="https://github.com/yinli-systems/single-gpu-inference-lab">Repository</a>
-            </div>
-            <h3>Single-GPU Inference Lab</h3>
-            <p>
-              Inference research on request-level chunked-prefill cost geometry, GPU kernels and runtime profiling.
-              Pairing-aware features reduce geometry-out-of-distribution prediction MAE from 56–340 ms to
-              1.2–3.1 ms across seven model/GPU datasets; better prediction did not establish better scheduler goodput.
-            </p>
-            <dl class="proof-list">
-              <div><dt>Proof</dt><dd><a href="https://github.com/yinli-systems/single-gpu-inference-lab/blob/main/docs/when-token-budgets-lie.md">When Token Budgets Lie — technical report</a>; L20/A100 controls and raw artifacts</dd></div>
-              <div><dt>Axis</dt><dd>GPU kernels, serving/training constraints, single-card systems evidence</dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Post-training | verifier-guided inference</p>
-              <a href="https://github.com/yinli-systems/L20-CodeForge">Repository</a>
-            </div>
-            <h3>L20-CodeForge</h3>
-            <p>
-              Single-L20 post-training and verifier-guided inference stack for executable code benchmarks,
-              with reproduction scripts, artifact hashes, and explicit claim boundaries.
-            </p>
-            <dl class="proof-list">
-              <div><dt>Proof</dt><dd>Reproduction scripts and benchmark artifacts</dd></div>
-              <div><dt>Axis</dt><dd>Code generation, RLVR, executable validation</dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Fine-tuning | evaluation</p>
-              <a href="https://github.com/yinli-systems/nl2sql-benchmark">Repository</a>
-            </div>
-            <h3>nl2sql-benchmark</h3>
-            <p>Text-to-SQL fine-tuning and multi-path inference with Qwen2.5-Coder-7B.</p>
-            <dl class="proof-list">
-              <div><dt>Proof</dt><dd>Spider/BIRD-style evaluation, cost curves, export paths</dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Evaluation | supervised classifiers</p>
-              <a href="https://github.com/yinli-systems/goemotions-roberta-large-focal">Repository</a>
-            </div>
-            <h3>goemotions-roberta-large-focal</h3>
-            <p>RoBERTa-large emotion classifier with focal loss, tuned thresholds, and test macro-F1 0.5330.</p>
-            <dl class="proof-list">
-              <div><dt>Proof</dt><dd>Reported test macro-F1, threshold tuning, reproducible evaluation path</dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Reranking | FinanceMTEB</p>
-              <a href="https://github.com/yinli-systems/finmteb-zh-reranker-sota">Repository</a>
-            </div>
-            <h3>finmteb-zh-reranker-sota</h3>
-            <p>Chinese finance reranking snapshot with Qwen3-Reranker-8B and public comparison context.</p>
-            <dl class="proof-list">
-              <div><dt>Proof</dt><dd>Reported MAP run, CI checks, leaderboard snapshot</dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Retrieval | agent systems</p>
-              <a href="https://github.com/yinli-systems/signal-rag">Repository</a>
-            </div>
-            <h3>signal-rag</h3>
-            <p>Search and retrieval workbench with query planning, source-trust tiers, and citation checks.</p>
-            <dl class="proof-list">
-              <div><dt>Proof</dt><dd>Recall evaluation, extractive fallback, benchmark examples</dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">AI4S infra | scientific agents</p>
-              <a href="https://github.com/yinli-systems/scitrace-rl">Repository</a>
-            </div>
-            <h3>scitrace-rl</h3>
-            <p>Trace, validation, and reward infrastructure for scientific agents.</p>
-            <dl class="proof-list">
-              <div><dt>Proof</dt><dd>Adversarial cases, semantic judge, deterministic validators</dd></div>
-            </dl>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <p class="project-type">Retrieval benchmark | provenance</p>
-              <a href="https://github.com/yinli-systems/coreb-retrieval-sota">Repository</a>
-            </div>
-            <h3>coreb-retrieval-sota</h3>
-            <p>CoREB retrieval benchmark snapshot with CI-backed artifacts and result provenance.</p>
-            <dl class="proof-list">
-              <div>
-                <dt>Proof</dt>
-                <dd>
-                  Versioned result files, reproducible evaluation path, and
-                  <a href="https://github.com/hq-bench/coreb/issues/1">upstream submission issue</a>
-                </dd>
-              </div>
-            </dl>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="publications">
-        <div class="section-heading">
-          <p class="eyebrow">Research papers</p>
-          <h2>Selected publications and preprints.</h2>
-          <p>Conference and workshop publications are distinguished from independent preprints.</p>
-        </div>
-        <div class="evidence-rail">
-          <article>
-            <span>NeurIPS 2026 · AI for Drug Discovery workshop · accepted</span>
-            <h3>EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction</h3>
-            <p>Joint prediction of antibody-antigen contacts, epitopes and paratopes using protein representations and predicted geometry. Equal-contribution co-first author.</p>
-          </article>
-          <article>
-            <span>arXiv preprint · June 2026 · sole author</span>
+    <section class="portfolio-section" id="publications" aria-labelledby="papers-title">
+      <header class="section-label">
+        <p class="kicker">02 / Publications</p>
+        <h2 id="papers-title">Selected papers &amp; preprints</h2>
+      </header>
+      <div class="papers">
+        <article class="paper-row">
+          <div class="paper-year">2026</div>
+          <div>
+            <p class="paper-venue">NeurIPS AI4DD Workshop · Accepted · Co-first author</p>
+            <h3>EPIC: Epitope–Paratope Interleaved Contact Learning for Antibody–Antigen Interface Prediction</h3>
+            <p>Yijingxiu Lu*, <strong>Yin Li*</strong>, Wuyu Yang*, Xinyu Chen, Tianyuan Wang · *Equal contribution</p>
+            <p>Joint prediction of epitopes, paratopes and residue contacts using sequence representations and predicted geometry.</p>
+            <a class="plain-link" href="https://www.clickmab.com/en/news/epic-neurips-2026-ai4dd/">Acceptance announcement</a>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="paper-year">2026</div>
+          <div>
+            <p class="paper-venue">arXiv preprint · Sole author</p>
             <h3><a href="https://arxiv.org/abs/2606.22189">L20-Edu-135M: An Auditable Single-GPU Study of Data-Efficient Small Language Modeling</a></h3>
-            <p>Resource-constrained pretraining, data filtering, matched baseline evaluation, and post-training failure analysis.</p>
-          </article>
-          <article>
-            <span>IEEE ACAI 2025 · conference paper</span>
+            <p><strong>Yin Li</strong></p>
+            <p>A complete small-model training pipeline under a single-GPU budget, including data quality controls, matched baseline evaluation and negative RLVR findings.</p>
+            <a class="plain-link" href="https://arxiv.org/abs/2606.22189">arXiv</a>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="paper-year">2025</div>
+          <div>
+            <p class="paper-venue">IEEE ACAI · Conference paper</p>
             <h3><a href="https://doi.org/10.1109/ACAI68217.2025.11406458">Transformer Beyond Semantics: Next-Generation Transformer Integrating Emotional Representations</a></h3>
-            <p>Architectural research on the integration of emotional and semantic representations in transformers.</p>
-          </article>
-          <article>
-            <span>arXiv preprint · December 2025 · sole author</span>
+            <a class="plain-link" href="https://doi.org/10.1109/ACAI68217.2025.11406458">DOI</a>
+          </div>
+        </article>
+        <article class="paper-row compact">
+          <div class="paper-year">2025</div>
+          <div>
+            <p class="paper-venue">arXiv preprint · Sole author</p>
             <h3><a href="https://arxiv.org/abs/2601.00828">Decomposing LLM Self-Correction: The Accuracy-Correction Paradox and Error Depth Hypothesis</a></h3>
-            <p>Experiments separating error detection, localization and correction in language models.</p>
-          </article>
-          <article>
-            <span>arXiv preprint · June 2025 · sole author</span>
+          </div>
+        </article>
+        <article class="paper-row compact">
+          <div class="paper-year">2025</div>
+          <div>
+            <p class="paper-venue">arXiv preprint · Sole author</p>
             <h3><a href="https://arxiv.org/abs/2506.06398">Theoretical Analysis of Positional Encodings in Transformer Models: Impact on Expressiveness and Generalization</a></h3>
-            <p>Theoretical and synthetic-task analysis of positional encodings, generalization and sequence-length extrapolation.</p>
-          </article>
-        </div>
-      </section>
+          </div>
+        </article>
+      </div>
+    </section>
 
-      <section class="section split" id="evidence">
-        <div class="section-heading sticky-heading">
-          <p class="eyebrow">Evidence model</p>
-          <h2>A good repository should behave like a lab instrument.</h2>
-          <p>
-            The page is optimized for reviewers who scan quickly: what problem is solved, what can be
-            reproduced, what was measured, and where the claim stops.
-          </p>
-        </div>
-        <div class="evidence-rail">
-          <article>
-            <span>Input contract</span>
-            <h3>Datasets, prompts, traces, and configs are named.</h3>
-            <p>No invisible benchmark setup. Inputs should be inspectable before running anything.</p>
-          </article>
-          <article>
-            <span>Execution contract</span>
-            <h3>Commands produce stable artifacts.</h3>
-            <p>Scripts, Make targets, and CI paths make evaluation repeatable after code changes.</p>
-          </article>
-          <article>
-            <span>Claim contract</span>
-            <h3>Metrics include provenance and limitations.</h3>
-            <p>Reported numbers should point to hardware notes, data versions, and known failure modes.</p>
-          </article>
-          <article>
-            <span>Agent contract</span>
-            <h3>Actions leave traces that can be audited.</h3>
-            <p>Tool calls, citations, validators, retries, and escalation paths are stored as system data.</p>
-          </article>
-        </div>
-      </section>
+    <section class="portfolio-section" id="opensource" aria-labelledby="oss-title">
+      <header class="section-label">
+        <p class="kicker">03 / Open source</p>
+        <h2 id="oss-title">Selected upstream contributions</h2>
+        <p class="section-description">Merged changes in ML runtimes, distributed training and data systems.</p>
+      </header>
+      <div class="oss-list">
+        <article class="oss-row">
+          <h3>vLLM</h3><div><p>Logprob correctness across generate, derender, chat and completions; integer token IDs in Python and Rust. The documented live-server test reduced mismatched positions from 215 to 0 across 1,632 comparable positions.</p><a href="https://github.com/vllm-project/vllm/pull/59518">#59518</a> · <a href="https://github.com/vllm-project/vllm/pull/58181">#58181</a></div>
+        </article>
+        <article class="oss-row">
+          <h3>PyTorch TorchTitan</h3><div><p>Vocabulary-parallel RL policy logprobs and entropy without full-vocabulary gathers, with distributed gradient parity tests and a batch-invariant fallback.</p><a href="https://github.com/pytorch/torchtitan/pull/4685">#4685</a></div>
+        </article>
+        <article class="oss-row">
+          <h3>Apache DataFusion</h3><div><p>Avoid hidden backing-buffer work in sliced list operations; one component case improved from 184.46 µs to 0.823 µs. Expanded dictionary group-by benchmark coverage separately.</p><a href="https://github.com/apache/datafusion/pull/25300">#25300</a> · <a href="https://github.com/apache/datafusion/pull/25303">#25303</a></div>
+        </article>
+        <article class="oss-row">
+          <h3>Triton</h3><div><p>Runtime cache integrity, unnecessary single-configuration autotuning and tensor-indexing correctness.</p><a href="https://github.com/triton-lang/triton/pull/10411">#10411</a> · <a href="https://github.com/triton-lang/triton/pull/10413">#10413</a> · <a href="https://github.com/triton-lang/triton/pull/10429">#10429</a></div>
+        </article>
+        <article class="oss-row">
+          <h3>FlashAttention / ONNX Runtime</h3><div><p>CuTe SM120/SM121 compile-time handling and per-kernel CUDA/FMHA shared-memory initialization.</p><a href="https://github.com/Dao-AILab/flash-attention/pull/2671">FlashAttention #2671</a> · <a href="https://github.com/microsoft/onnxruntime/pull/29140">ONNX Runtime #29140</a></div>
+        </article>
+        <article class="oss-row">
+          <h3>Inspect AI / Arrow</h3><div><p>Bounded continuation of oversized sandbox JSON-RPC responses; checked temporal casts and LargeList schema preservation.</p><a href="https://github.com/UKGovernmentBEIS/inspect_ai/pull/4371">Inspect AI #4371</a> · <a href="https://github.com/apache/arrow-rs/pull/10907">Arrow #10907</a> · <a href="https://github.com/apache/arrow-rs/pull/10298">#10298</a></div>
+        </article>
+      </div>
+      <div class="section-end"><a class="solid-link" href="https://github.com/yinli-systems/yinli-systems/blob/main/UPSTREAM.md">Full upstream contribution record</a><p class="scope">The full record distinguishes authored merged PRs, adopted changes, reviews, issue reports and open proposals.</p></div>
+    </section>
 
-      <section class="section" id="stack">
-        <div class="section-heading">
-          <p class="eyebrow">Stack map</p>
-          <h2>Pragmatic tools for measurable model systems.</h2>
-        </div>
-        <div class="stack-grid">
-          <div>
-            <span>Model systems</span>
-            <p>PyTorch, Transformers, LoRA/QLoRA, vLLM, lm-eval, Triton runtime, C++/CUDA</p>
-          </div>
-          <div>
-            <span>Evaluation</span>
-            <p>Golden sets, regression tests, semantic judges, citation checks, benchmark reports</p>
-          </div>
-          <div>
-            <span>Applications</span>
-            <p>RAG, text-to-SQL, tool use, structured generation, scientific workflows</p>
-          </div>
-          <div>
-            <span>Infrastructure</span>
-            <p>FastAPI, TypeScript, Docker, GitHub Actions, SQLite, PostGIS, Redis, Kafka</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section repo-matrix" aria-label="Repository matrix">
-        <div class="matrix-heading">
-          <p class="eyebrow">Repository matrix</p>
-          <h2>Work surfaces grouped by capability.</h2>
-        </div>
-        <div class="matrix-grid">
-          <div>
-            <h3>Training and inference</h3>
-            <a href="https://github.com/carla-simulator/carla/pull/9791">CARLA PR #9791</a>
-            <a href="https://github.com/triton-lang/triton/pull/10411">Triton PR #10411</a>
-            <a href="https://github.com/triton-lang/triton/pull/10413">Triton PR #10413</a>
-            <a href="https://github.com/microsoft/onnxruntime/pull/29140">ONNX Runtime PR #29140</a>
-            <a href="https://github.com/apache/tvm/pull/19818">TVM PR #19818</a>
-            <a href="https://github.com/pytorch/torchtitan/pull/3456">TorchTitan PR #3456</a>
-            <a href="https://github.com/apache/datafusion/pull/23066">DataFusion PR #23066</a>
-            <a href="https://github.com/apache/datafusion/pull/23226">DataFusion PR #23226</a>
-            <a href="https://github.com/Dao-AILab/flash-attention/pull/2671">FlashAttention PR #2671</a>
-            <a href="https://github.com/ray-project/ray/pull/64184">Ray PR #64184</a>
-            <a href="https://github.com/mlc-ai/xgrammar/pull/667">xgrammar PR #667</a>
-            <a href="https://github.com/gradio-app/gradio/issues/13556">Gradio issue #13556</a>
-            <a href="https://github.com/pytorch/pytorch/issues/188023">PyTorch issue #188023</a>
-            <a href="https://github.com/yinli-systems/yinli-systems/blob/main/UPSTREAM.md">Full upstream contribution record</a>
-            <a href="https://github.com/yinli-systems/l20-pretraining-lab">L20 Pretraining Lab</a>
-            <a href="https://github.com/yinli-systems/L20-CodeForge">L20-CodeForge</a>
-            <a href="https://github.com/yinli-systems/single-gpu-inference-lab">Single-GPU Inference Lab</a>
-            <a href="https://github.com/yinli-systems/l20-edu-135m-pretrain">l20-edu-135m-pretrain</a>
-            <a href="https://github.com/yinli-systems/llm-quant-bench">llm-quant-bench</a>
-            <a href="https://github.com/yinli-systems/bitnet-1p58b-experiments">bitnet-1p58b-experiments</a>
-          </div>
-          <div>
-            <h3>Retrieval and ranking</h3>
-            <a href="https://github.com/yinli-systems/signal-rag">signal-rag</a>
-            <a href="https://github.com/yinli-systems/arabic-retrieval-lab">arabic-retrieval-lab</a>
-            <a href="https://github.com/yinli-systems/finmteb-zh-reranker-sota">finmteb-zh-reranker-sota</a>
-            <a href="https://github.com/yinli-systems/coreb-retrieval-sota">coreb-retrieval-sota</a>
-          </div>
-          <div>
-            <h3>Agents and traces</h3>
-            <a href="https://github.com/yinli-systems/scitrace-rl">scitrace-rl</a>
-            <a href="https://github.com/yinli-systems/CodeGraph">CodeGraph</a>
-          </div>
-          <div>
-            <h3>Structured systems</h3>
-            <a href="https://github.com/yinli-systems/nl2sql-benchmark">nl2sql-benchmark</a>
-            <a href="https://github.com/yinli-systems/goemotions-roberta-large-focal">goemotions-roberta-large-focal</a>
-            <a href="https://github.com/yinli-systems/order-delta-bench">order-delta-bench</a>
-            <a href="https://github.com/yinli-systems/accessible-route-planner">accessible-route-planner</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" id="contact">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Open to research engineering, LLM systems, evaluation infrastructure, and AI4S opportunities.</h2>
-        </div>
-        <div class="contact-links">
-          <a href="https://github.com/yinli-systems">GitHub</a>
-          <a href="https://github.com/triton-lang/triton/pull/10411">Triton PR #10411</a>
-          <a href="https://github.com/microsoft/onnxruntime/pull/29140">ONNX Runtime PR #29140</a>
-          <a href="https://github.com/apache/tvm/pull/19818">TVM PR #19818</a>
-          <a href="https://github.com/pytorch/torchtitan/pull/3456">TorchTitan PR #3456</a>
-          <a href="https://github.com/apache/datafusion/pull/23066">DataFusion PR #23066</a>
-          <a href="https://github.com/apache/datafusion/pull/23226">DataFusion PR #23226</a>
-          <a href="https://github.com/carla-simulator/carla/pull/9791">CARLA PR #9791</a>
-          <a href="https://github.com/Dao-AILab/flash-attention/pull/2671">FlashAttention PR #2671</a>
-          <a href="https://github.com/ray-project/ray/pull/64184">Ray PR #64184</a>
-          <a href="https://github.com/mlc-ai/xgrammar/pull/667">xgrammar PR #667</a>
-          <a href="https://github.com/gradio-app/gradio/issues/13556">Gradio issue #13556</a>
-          <a href="https://github.com/pytorch/pytorch/issues/188023">PyTorch issue #188023</a>
-          <a href="https://github.com/yinli-systems/L20-CodeForge">L20-CodeForge</a>
-          <a href="https://github.com/yinli-systems/nl2sql-benchmark">nl2sql-benchmark</a>
-        </div>
-      </section>
-    </main>
-  </body>
+    <footer class="footer" id="contact">
+      <div><p class="kicker">Contact &amp; links</p><h2>Yin Li</h2><p>Foundation model research and ML systems.</p></div>
+      <div class="link-row"><a class="plain-link" href="https://github.com/yinli-systems">GitHub</a><a class="plain-link" href="https://huggingface.co/Epode">Hugging Face</a></div>
+    </footer>
+  </main>
+</body>
 </html>
