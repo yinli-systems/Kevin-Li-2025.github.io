@@ -6,7 +6,7 @@ This static site highlights foundation-model research, selected papers and prepr
 
 ## Featured research
 
-- [Epode](https://huggingface.co/Epode) — foundation model family.
+- [Epode](https://github.com/yinli-systems/epode) — sparse MoE foundation model family ([Hugging Face](https://huggingface.co/epode-ai)).
 - [L20-1B-20B-Base](https://github.com/yinli-systems/l20-pretraining-lab/blob/main/pretraining/MODEL_CARD.md) — 1.1B model trained from scratch on one L20 with 20B prediction tokens.
 - [When Token Budgets Lie](https://github.com/yinli-systems/single-gpu-inference-lab/blob/main/docs/when-token-budgets-lie.md) — inference cost-model research.
 - [Upstream contribution record](https://github.com/yinli-systems/yinli-systems/blob/main/UPSTREAM.md) — separate merged PRs, adopted changes, reviews, reports and open proposals.
