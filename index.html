@@ -65,7 +65,7 @@
             <li style="--c: var(--canto)">Canto <small>3.3B</small></li>
             <li style="--c: var(--saga)">Saga <small>7B</small></li>
           </ul>
-          <p>Four sizes, each with a chat version: Note 0.5B, Verse 1B, Canto 3.3B and Saga 7B, in English and Chinese. I designed the architecture and ran the whole pipeline on a small GPU budget: data curation, pretraining, post-training, evaluation and serving.</p>
+          <p>Four completed sizes, each with a chat version: Note 0.5B, Verse 1B, Canto 3.3B and Saga 7B, in English and Chinese. The flagship, Odyssey 15B (15.1B total, 1.87B active parameters), is in pretraining at 159B of 300B planned tokens, with post-training under way. I designed the architecture and ran the whole pipeline on a small GPU budget: data curation, pretraining, post-training, evaluation and serving.</p>
           <div class="metric-grid">
             <div><strong>6.93B / 1.39B</strong><small>Saga 7B total / active parameters</small></div>
             <div><strong>106B</strong><small>Saga pretraining tokens</small></div>
@@ -82,10 +82,10 @@
           </div>
           <figure class="arch-figure">
             <img src="assets/epode_base_benchmarks.svg" width="1760" height="762" loading="lazy" alt="Grouped bar chart of the Epode base models, Note 0.5B, Verse 1B, Canto 3.3B and Saga 7B, plus Odyssey 15B, which is still in training and drawn hatched, on avg8, HellaSwag, PIQA, WinoGrande, BoolQ, ARC-Challenge, MMLU, MMLU-Pro, GSM8K, HumanEval and MBPP.">
-            <figcaption>The four released base models and Odyssey 15B on the same evaluation protocol (lm-eval 0.4.13, full test sets, greedy decoding). Odyssey 15B is still in training: its hatched bars are a snapshot at 119B of 1T planned tokens (recency-weighted average of the sixteen checkpoints from step 21,000 to 28,500), not a final checkpoint.</figcaption>
+            <figcaption>The four completed base models and Odyssey 15B on the same evaluation protocol (lm-eval 0.4.13, full test sets, greedy decoding). Odyssey 15B is still in training: its hatched bars are a snapshot at 159B of 300B planned tokens (recency-weighted average of the checkpoints from step 21,000 to 38,000, before any learning-rate decay), not a final checkpoint.</figcaption>
           </figure>
-          <div class="link-row"><a class="solid-link" href="https://github.com/yinli-systems/epode">Source code</a><a class="plain-link" href="https://huggingface.co/epode-ai">Hugging Face organization</a></div>
-          <p class="scope">Scores from my own harness (lm-eval 0.4.13 settings, greedy decoding, full test sets), not official leaderboard numbers. Training data was checked against a 13-gram index of every evaluation set. Checkpoint availability varies by model.</p>
+          <div class="link-row"><a class="solid-link" href="https://github.com/epode-lab/epode">Source code</a><a class="plain-link" href="https://github.com/epode-lab">Epode Lab on GitHub</a><a class="plain-link" href="https://github.com/epode-lab/epode-eval">Evaluation</a></div>
+          <p class="scope">Scores from my own harness (lm-eval 0.4.13 settings, greedy decoding, full test sets), not official leaderboard numbers. Training data was checked against a 13-gram index of every evaluation set. Epode weights are not public yet; research access is available on request.</p>
         </article>
 
         <article class="research-card">
@@ -241,7 +241,7 @@
       <header class="section-label">
         <p class="kicker">04 / Open source</p>
         <h2 id="oss-title">Selected upstream contributions</h2>
-        <p class="section-description">Merged changes in ML runtimes, distributed training and data systems.</p>
+        <p class="section-description">24 merged pull requests in 13 open-source projects, including vLLM, PyTorch TorchTitan, Triton, FlashAttention, ONNX Runtime, Apache TVM, Apache DataFusion and Apache Arrow: ML runtimes, distributed training and data systems.</p>
       </header>
       <div class="oss-list">
         <article class="oss-row">
